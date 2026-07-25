@@ -1,0 +1,51 @@
+# Secrets / env
+.env
+.env.*
+!.env.example
+secrets.env
+secrets.local.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs & runtime
+logs/
+Logs/
+*.log
+*.pid
+data/monitor.pid
+data/alerted_*.json
+.missing_site_email_last_sent
+
+# Heavy / generated outputs (keep templates at project root)
+Reports/
+reports/
+**/Reports/
+**/reports/
+
+# Offline wheels / bulky caches
+wheels/
+offline_packages/
+*.whl
+node_modules/
+
+# Local LLM bulky runtime
+Local LLM/models/
+**/models/*.gguf
+**/chroma*/
+**/sample_data/
